@@ -7,11 +7,13 @@ const String avatarImageUrl = 'https://avatars.githubusercontent.com/u/92762324?
 
 class HomePage extends StatelessWidget {
   const HomePage({super.key});
+  
+  static const String spaces = '\t\t\t\t\t';
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar:appBarComponent,
+      appBar:appBarComponent(context),
       body:Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
@@ -42,8 +44,15 @@ class HomePage extends StatelessWidget {
               ),
               
               ),
-              Text("Bem vindo!")
-               ]
+              Text("Bem vindo!", style:TextStyle(fontSize:35)),
+              Text('$spaces Este é um app de portfólio, onde contém informações sobre o meu perfil,\n$spaces meus projetos e contatos. Fique a vontade para explorar!\n', 
+              ),
+
+              
+              
+              
+
+              ]
               ,)
             
             ) ,)
