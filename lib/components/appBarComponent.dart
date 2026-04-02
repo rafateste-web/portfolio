@@ -6,7 +6,6 @@ import '../pages/projectsPage.dart';
 import '../pages/contactsPage.dart';
 
 
-
 TextStyle myTextStyle = TextStyle(color:Colors.white);
 
 

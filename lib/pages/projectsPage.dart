@@ -7,13 +7,18 @@ import 'package:flutter/material.dart';
 
 List<String>urlImageProjects = ['assets/java.png', 'assets/bank.png'];
 
-class ProjectsPage extends StatelessWidget {
+
+class ProjectsPage extends StatefulWidget {
   const ProjectsPage({super.key});
 
+  @override
+  State<ProjectsPage> createState() => _ProjectsPageState();
+}
 
+class _ProjectsPageState extends State<ProjectsPage> {
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
+    return  Scaffold(
       appBar: appBarComponent(context),
       body:Column(
         children: [

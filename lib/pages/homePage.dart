@@ -47,6 +47,7 @@ class HomePage extends StatelessWidget {
               Text("Bem vindo!", style:TextStyle(fontSize:35)),
               Text('$spaces Este é um app de portfólio, onde contém informações sobre o meu perfil,\n$spaces meus projetos e contatos. Fique a vontade para explorar!\n', 
               ),
+              
 
               
               
