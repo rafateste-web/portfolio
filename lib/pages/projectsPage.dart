@@ -26,9 +26,7 @@ class _ProjectsPageState extends State<ProjectsPage> {
             child:Text('Meus projetos', style:TextStyle(fontSize: 35))
           ),
           Center(child: Icon(Icons.laptop, size: 50,),),
-          ProjectCardComponent(nameProject: "Bank", descProject: "Projeto de um aplicativo de banco", urlImage: urlImageProjects[1]),
-          ProjectCardComponent(nameProject: "Cofee Shop", descProject: "Projeto de um ecommerce para uma cafeteria", urlImage: urlImageProjects[0]),
-
+          ProjectCardComponent()
         ],
       ),
 

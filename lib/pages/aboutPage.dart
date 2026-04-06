@@ -45,10 +45,20 @@ class AboutPage extends StatelessWidget {
               ),
               
               ),
-              Text("Sobre", style:TextStyle(fontSize:35)),
-              Text('$spaces Meu nome é Rafael Sebastião, tenho 20 anos e gosto muito de', 
+              Text("Sobre", style:TextStyle(fontSize:35, fontWeight: FontWeight(700))),
+              Text('$spaces\tMeu nome é Rafael Sebastião, tenho 20 anos e gosto muito de', 
               ),
-              Text('Programação!')
+              Text('programação!\n'),
+
+              Text('$spaces$spaces$spaces\tMinha jornada acadêmica na área começou na Etec no curso de\n$spaces $spaces${spaces}Desenvolvimento de Sistemas integrado ao Ensino Médio no ano de\n$spaces$spaces$spaces 2021, onde conheci a área de TI.\n'),
+
+              Text('\t\t\t\tEm 2027 cursei tecnólogo em Análise e Desenvolvimento de\n\t\t\t\tSistemas no Instituto Federal de Hortolândia.\n'),
+
+              Text('$spaces${spaces}Neste mesmo ano trabalhei como Jovem aprendiz na Bosch na\n$spaces$spacesárea de Soluções digitais, comcomitante com o téncico em'),
+
+              Text('Desenvolvimento de Sistemas no Senai\n'),
+
+              Text('$spaces$spaces$spaces\tAtualmente estou trabalhando como Desenvolvedor Mobile Junior\n$spaces$spaces${spaces}\tna empresa Digital Horizon!')
               ]
               ,)
             

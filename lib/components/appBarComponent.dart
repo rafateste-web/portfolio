@@ -15,7 +15,8 @@ AppBar appBarComponent (BuildContext context ){
   backgroundColor: Color(0xFF157EBF),
   
   title:Row(
-    mainAxisAlignment: MainAxisAlignment.spaceBetween,
+    
+    mainAxisAlignment: MainAxisAlignment.start,
     children:[
       TextButton(
         child:Icon(Icons.home, color:Colors.white),
